@@ -1,0 +1,29 @@
+{
+  "name": "Travel Umroh & Haji",
+  "short_name": "Umroh",
+  "description": "Travel Umroh & Haji — Paket, Tabungan, Cicilan, Doa, Komunitas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf6ee",
+  "theme_color": "#0d5e3d",
+  "categories": ["travel", "lifestyle"],
+  "lang": "id",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "maskable"
+    }
+  ]
+}

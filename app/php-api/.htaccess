@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Jangan rewrite file yang memang ada (config.php, seed.php dll bisa diakses langsung)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Semua request lain → index.php (untuk routing /auth/login dll)
+RewriteRule ^ index.php [QSA,L]
+
+# Block akses langsung ke config.php dari luar untuk keamanan
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
